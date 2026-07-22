@@ -45,6 +45,9 @@ IDE & Toolchain: STM32CubeIDE, C/C++
 
 Drivers/Libraries: STM32 Hardware Register Level & HAL Library
 
+<img width="650" height="600" alt="image" src="https://github.com/user-attachments/assets/2fc9ec5b-65d4-4feb-bdc7-eaf4c0502f8a" />
+
+
 🚀Getting Started
 
 Prerequisites
